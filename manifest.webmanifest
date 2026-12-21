@@ -1,0 +1,19 @@
+{
+  "name": "Business R&M Store",
+  "short_name": "R&M Store",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F5F6FA",
+  "theme_color": "#1B2A6B",
+  "lang": "pt-AO",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
