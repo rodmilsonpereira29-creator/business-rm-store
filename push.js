@@ -72,7 +72,8 @@
 
   /* ---------- aviso aos clientes ---------- */
   function bannerInfo(){
-    if(isAdminRoute() || S.done || firstVisit || !S.ready) return null;
+    if(isAdminRoute() || S.done || !S.ready) return null;
+    if(firstVisit && !standalone) return null;
     if(store.get("rm_push_on") === "1") return null;
     const no = Number(store.get("rm_push_no") || 0);
     if(no && Date.now() - no < 14 * 864e5) return null;
