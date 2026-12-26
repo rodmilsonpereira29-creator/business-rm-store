@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-AO">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>R&amp;M Store · Administração</title>
+<meta name="description" content="Reserva os teus produtos na Business R&amp;M Store. Pronta entrega e encomendas em Huambo e Luanda.">
+<meta name="theme-color" content="#1B2A6B">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="R&amp;M Admin">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest-admin.webmanifest">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="shell" id="shell">
+  <header id="top"></header>
+  <main id="view"></main>
+</div>
+
+<div class="toast" id="toast" role="alert" hidden>
+  <small>Entrega a chegar</small>
+  <pre id="toastText"></pre>
+  <div class="actions">
+    <button class="btn ghost small" data-act="alertClose">Fechar</button>
+    <a class="btn wa small" id="toastCall" href="#" target="_blank" rel="noopener">Falar com o cliente</a>
+  </div>
+</div>
+
+<script>if(!location.hash) location.hash = "#/admin";</script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="app.js"></script>
+<script src="sale.js"></script>
+<script src="push.js"></script>
+</body>
+</html>
