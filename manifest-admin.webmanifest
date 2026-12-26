@@ -2,7 +2,7 @@
   "name": "R&M Store · Administração",
   "short_name": "R&M Admin",
   "id": "/admin",
-  "start_url": "/#/admin",
+  "start_url": "/admin",
   "scope": "/",
   "display": "standalone",
   "background_color": "#F5F6FA",
